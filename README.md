@@ -4,6 +4,8 @@
 
 An easily-installable command-line to output the process tree in machine readable format. Suitable for pasting into an LLM.
 
+Warning. This is ai-generated and I cannot guarantee to not changing the options! If people use it I may freeze it but don't use it in automated scripts unless you are freezing.
+
 ## Motivation
 Do you ever get a feeling like "what is wrong with the world". It feels very odd that this tool does not exist, so I am creating it.
 
